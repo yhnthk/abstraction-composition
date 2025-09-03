@@ -1,4 +1,4 @@
-// // abstraction
+// // abstraction & composition
 // class Animal {
 //     constructor() {
 //         if (new.target === Animal) {
@@ -51,4 +51,5 @@ class Car {
     }
 }
 let car = new Car();
+
 car.drive();
